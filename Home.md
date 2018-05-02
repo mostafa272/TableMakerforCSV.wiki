@@ -1,6 +1,7 @@
-Welcome to the TableMakerforCSV wiki!
+Welcome to the TableMakerforCSV wiki!    
+![Table Maker for CSV](https://github.com/mostafa272/TableMakerforCSV/blob/master/logo.png)   
 
-**Table Maker for CSV **is a Joomla free module that creates a HTML table from the input csv file. Before using this module, You must upload csv file in Joomla images folder.    
+**Table Maker for CSV**   is a Joomla free module that creates a HTML table from the input csv file. Before using this module, You must upload csv file in Joomla images folder.    
 
 **Features of Table Maker for CSV:**       
 
