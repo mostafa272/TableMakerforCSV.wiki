@@ -11,4 +11,6 @@ Welcome to the TableMakerforCSV wiki!
 
 3) You can add custom captions for columns.    
 
-4) CSS styling for table    
+4) CSS styling for table  
+
+5) Table pagination (has been added in version 2.0)  
