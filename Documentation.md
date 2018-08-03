@@ -13,3 +13,8 @@ I think all things about these fields are clear. Well, I just write some notes a
 2) You can add your custom captions in the caption field. Separate each item with @#. Leave it blank, If you have proper captions in csv file.    
      
 3) Posttext is shown after table and Pretext is shown before table.  
+
+## UPDATE:                                                 
+The Table pagination has been added to module in version 2.0. You can see pagination setting in following figure:          
+                                                              
+![](https://github.com/mostafa272/TableMakerforCSV/blob/master/back-pagination.png)
