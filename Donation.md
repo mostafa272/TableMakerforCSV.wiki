@@ -1,4 +1,4 @@
-## Donate to support us  
+## Buy me a coffee
 
 [![ko-fi](https://www.ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/O5O311089)               
 
