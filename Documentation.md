@@ -18,3 +18,5 @@ I think all things about these fields are clear. Well, I just write some notes a
 The Table pagination has been added to module in version 2.0. You can see pagination setting in following figure:          
                                                               
 ![](https://github.com/mostafa272/TableMakerforCSV/blob/master/back-pagination.png)
+
+[![ko-fi](https://www.ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/O5O311089)
